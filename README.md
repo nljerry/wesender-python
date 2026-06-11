@@ -42,4 +42,4 @@ Python 3.8+ (geen externe dependencies)
 ## Links
 
 - [Documentatie](https://wesender.nl/docs/sdks/python)
-- [Issues](https://github.com/nljerry/wesender-python/issues)
+- [Issues](https://github.com/wesender/wesender-python/issues)
